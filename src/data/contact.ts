@@ -5,8 +5,8 @@ export const contactMethods: ContactMethod[] = [
     id: 'email',
     type: 'email',
     label: 'Email',
-    value: 'contact@sipsipdesign.com',
-    href: 'mailto:contact@sipsipdesign.com',
+    value: 'kerli@sipsipdesign.com',
+    href: 'mailto:kerli@sipsipdesign.com',
     icon: 'email',
   },
   {
@@ -24,6 +24,6 @@ export const contactMethods: ContactMethod[] = [
 export const siteConfig = {
   name: 'SIPSIP DESIGN',
   description: 'Handcrafted ceramic art and design',
-  email: 'contact@sipsipdesign.com',
+  email: 'kerli@sipsipdesign.com',
   instagram: 'https://instagram.com/sipsipdesign',
 } as const;
